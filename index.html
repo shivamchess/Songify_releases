@@ -770,14 +770,14 @@
           <div>
             <div class="version-row">
               <span class="dot" aria-hidden="true"></span>
-              <span id="version-badge">v4.0.0 · Build 19</span>
+              <span id="version-badge">v4.0.1 · Build 20</span>
             </div>
             <h1>Your music, offline and ad-free</h1>
             <p class="lead">
               A minimal Android music player inspired by Nothing OS. Import Spotify and YouTube playlists, save songs directly to your phone, and listen with synced lyrics and zero interruptions.
             </p>
             <div class="cta-row">
-              <a id="download-btn" class="btn-primary" href="https://github.com/shivamchess/Songify_releases/releases/download/v4.0.0/app-release.apk">
+              <a id="download-btn" class="btn-primary" href="https://github.com/shivamchess/Songify_releases/releases/download/v4.0.1/app-release.apk">
                 <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M12 3v12"></path>
                   <path d="m7 10 5 5 5-5"></path>
@@ -960,17 +960,16 @@
         <div class="split">
           <div class="card">
             <div class="section-head" style="margin-bottom:4px;">
-              <h2 id="notes-title">Songify v4.0.0</h2>
+              <h2 id="notes-title">Songify v4.0.1</h2>
               <span class="section-sub" id="notes-date">Dec 28, 2026</span>
             </div>
             <ul class="notes-list" id="notes-list">
-              <li>Audio Studio: 5-band hardware equalizer with presets (Flat, Bass, Vocal, Late Night, Rock, Pop) and Live Vibe modes (Slowed &amp; Chill, Sped Up, Lo-Fi Warm, Bass Punch).</li>
-              <li>Editorial Story Cards: share synced lyric quotes and track artwork as crisp vertical cards.</li>
-              <li>Now Playing styles &amp; Focus Mode: switch between Squircle, Spinning Vinyl, and Full-Bleed Poster views, or open Focus / Car Mode with a bold clock and large controls.</li>
-              <li>Continue Where You Left Off: saves your last track, queue, and timestamp across restarts with a quick Resume card on Home and Mini Player.</li>
-              <li>1-tap Playlist Share Codes: share and import playlists offline via compact SONGIFY1 codes straight from Search, Import, or Playlist details.</li>
-              <li>Appearance Studio v4: 10 color-theory palettes, Match Album Art Accent, Card Surface, Corner Geometry, and Seekbar styles.</li>
-              <li>Smooth live playback timers &amp; background fixes: dedicated position updates, persistent media controls when paused, 30m auto-resume window, and hardened backups.</li>
+              <li>Fixes online pause-and-reset loop: seamlessly refreshes expired HTTP 403/410/404 audio URLs inside the proxy on the same socket (512 KB chunks + alternate-client fallback).</li>
+              <li>Stale stream version guard: prevents an old dying proxy request from killing a freshly loaded retry for the same track.</li>
+              <li>Buffer-aware recovery &amp; rock-solid resume: avoids stopping playback when 4s+ is buffered ahead, preserves the real live timestamp across errors/stops, and verifies resume seek before playing.</li>
+              <li>Smarter EOF &amp; retry guards: catches truncated stream durations via track metadata and stops retries from falsely resetting during loops.</li>
+              <li>Skip Silence clarity: clarifies in Settings and Audio Studio that Skip Silence is best for podcasts and may skip quiet intros.</li>
+              <li>Includes everything from v4.0.0: 5-band EQ, Vibe modes, Story Cards, Vinyl &amp; Poster styles, Focus Mode, Resume pill, SONGIFY1 share codes, and 10 palettes.</li>
             </ul>
           </div>
 

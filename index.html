@@ -770,14 +770,14 @@
           <div>
             <div class="version-row">
               <span class="dot" aria-hidden="true"></span>
-              <span id="version-badge">v3.3.4 · Build 13</span>
+              <span id="version-badge">v4.0.0 · Build 19</span>
             </div>
             <h1>Your music, offline and ad-free</h1>
             <p class="lead">
               A minimal Android music player inspired by Nothing OS. Import Spotify and YouTube playlists, save songs directly to your phone, and listen with synced lyrics and zero interruptions.
             </p>
             <div class="cta-row">
-              <a id="download-btn" class="btn-primary" href="https://github.com/shivamchess/Songify_releases/releases/download/v3.3.4/app-release.apk">
+              <a id="download-btn" class="btn-primary" href="https://github.com/shivamchess/Songify_releases/releases/download/v4.0.0/app-release.apk">
                 <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M12 3v12"></path>
                   <path d="m7 10 5 5 5-5"></path>
@@ -788,7 +788,7 @@
               <a class="btn-secondary" href="#changelog">What changed</a>
             </div>
             <div class="meta-line">
-              <span id="apk-size">58.9 MB</span>
+              <span id="apk-size">60.0 MB</span>
               <span>Android 6.0+</span>
               <span>No uninstall needed for updates</span>
             </div>
@@ -889,22 +889,30 @@
               <circle cx="9" cy="9" r="2"></circle>
               <path d="m21 15-5-5L5 21"></path>
             </svg>
-            <h3>Custom covers and themes</h3>
-            <p>Set your own playlist photos, wallpaper backdrops, blur, dim level, and adaptive accent colors.</p>
+            <h3>Appearance Studio and styles</h3>
+            <p>Pick from 10 curated palettes, Match Album Art accent, Vinyl or Poster player views, and custom wallpapers.</p>
           </article>
           <article class="card">
             <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              <line x1="4" y1="21" x2="4" y2="14"></line>
+              <line x1="4" y1="10" x2="4" y2="3"></line>
+              <line x1="12" y1="21" x2="12" y2="12"></line>
+              <line x1="12" y1="8" x2="12" y2="3"></line>
+              <line x1="20" y1="21" x2="20" y2="16"></line>
+              <line x1="20" y1="12" x2="20" y2="3"></line>
+              <line x1="1" y1="14" x2="7" y2="14"></line>
+              <line x1="9" y1="8" x2="15" y2="8"></line>
+              <line x1="17" y1="16" x2="23" y2="16"></line>
             </svg>
-            <h3>Atomic local backups</h3>
-            <p>Serialized writes, rolling .bak recovery, and empty-wipe guards keep playlists and likes protected.</p>
+            <h3>Audio Studio and Focus Mode</h3>
+            <p>Dial in the 5-band equalizer, Live Vibe presets, Story Cards, and distraction-free car/desk Focus Mode.</p>
           </article>
           <article class="card">
             <svg class="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"></path>
             </svg>
-            <h3>Data Saver and Offline Mode</h3>
-            <p>Cut bandwidth on slow connections with lighter audio and instant local-only playback alerts.</p>
+            <h3>Share codes and Resume</h3>
+            <p>Share playlists offline with 1-tap SONGIFY1 codes and pick up right where you left off across restarts.</p>
           </article>
         </div>
       </section>
@@ -952,15 +960,17 @@
         <div class="split">
           <div class="card">
             <div class="section-head" style="margin-bottom:4px;">
-              <h2 id="notes-title">Songify v3.3.4</h2>
-              <span class="section-sub" id="notes-date">Latest release</span>
+              <h2 id="notes-title">Songify v4.0.0</h2>
+              <span class="section-sub" id="notes-date">Dec 28, 2026</span>
             </div>
             <ul class="notes-list" id="notes-list">
-              <li>Atomic serialized library writes replace non-atomic delete-then-rename to prevent corrupted JSON during playback or parallel downloads.</li>
-              <li>Rolling backup files (.bak and .safety_bak) with automatic quarantine and recovery from backup or legacy temp files.</li>
-              <li>Orphan offline download scanner automatically re-indexes audio files still on device using MediaStore and ID3 tags.</li>
-              <li>Hard guards block empty local libraries from overwriting Supabase cloud backups, plus startup auto-restore when local data is empty.</li>
-              <li>Manual "Recover offline downloads" action added in Settings under Storage and Library.</li>
+              <li>Audio Studio: 5-band hardware equalizer with presets (Flat, Bass, Vocal, Late Night, Rock, Pop) and Live Vibe modes (Slowed &amp; Chill, Sped Up, Lo-Fi Warm, Bass Punch).</li>
+              <li>Editorial Story Cards: share synced lyric quotes and track artwork as crisp vertical cards.</li>
+              <li>Now Playing styles &amp; Focus Mode: switch between Squircle, Spinning Vinyl, and Full-Bleed Poster views, or open Focus / Car Mode with a bold clock and large controls.</li>
+              <li>Continue Where You Left Off: saves your last track, queue, and timestamp across restarts with a quick Resume card on Home and Mini Player.</li>
+              <li>1-tap Playlist Share Codes: share and import playlists offline via compact SONGIFY1 codes straight from Search, Import, or Playlist details.</li>
+              <li>Appearance Studio v4: 10 color-theory palettes, Match Album Art Accent, Card Surface, Corner Geometry, and Seekbar styles.</li>
+              <li>Smooth live playback timers &amp; background fixes: dedicated position updates, persistent media controls when paused, 30m auto-resume window, and hardened backups.</li>
             </ul>
           </div>
 
